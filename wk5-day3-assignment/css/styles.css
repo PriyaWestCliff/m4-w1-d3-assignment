@@ -1,0 +1,98 @@
+@import url(https://fonts.googleapis.com/css?family=Bitter:400,400italic,700);
+/* Colors reference
+rgb(255,255,255)
+rgb(0,0,0)
+rgba(0,0,0,0.5)
+rgba(0,0,0,0.24)
+rgb(22, 34, 42)
+rgb(58, 96, 115)
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Bitter";
+}
+
+.main-wrapper {
+  width: 100%;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(to right, rgb(58, 96, 115), rgb(22, 34, 42));
+  padding: 110px 0;
+  text-align: center;
+}
+
+.header h1 {
+  color: rgb(255, 255, 255);
+  font-size: 2.4em;
+  font-weight: 700;
+}
+
+/* CONTENT */
+#vue {
+  max-width: 62em;
+  margin: 0 auto;
+  padding: 10px 0 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.7em;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: rgb(0, 0, 0);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 235px);
+  column-gap: 14px;
+  row-gap: 16px;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  width: 235px;
+  text-align: center;
+}
+
+/* IMAGE */
+.food-img {
+  width: 235px;
+  height: 250px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
+}
+
+/* TITLE */
+.food-title {
+  margin-top: 6px;
+  font-size: 0.95em;
+  font-weight: 700;
+}
+
+/* DESCRIPTION  */
+.food-desc {
+  width: 210px;
+  margin: 2px auto 6px;
+  font-size: 0.75em;
+  font-style: italic;
+  color: rgb(0, 0, 0);
+  line-height: 1.15;
+}
+
+/* BUTTON */
+.btn {
+  font-size: 0.7em;
+  padding: 4px 10px;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  background: rgb(255, 255, 255);
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=styles.css.map */
